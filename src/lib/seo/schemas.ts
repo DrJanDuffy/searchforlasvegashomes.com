@@ -8,12 +8,10 @@ import {
   EMAIL,
   OPENING_HOURS_SPEC,
   PHONE_E164,
-  POSTAL_CODE,
   SERVICE_AREAS,
   SITE_NAME,
   SITE_NAME_DOMAIN,
   SITE_URL,
-  STREET_ADDRESS,
 } from "@/config/site";
 import type { BreadcrumbItem, FaqItem } from "@/lib/seo/jsonLd";
 
@@ -40,18 +38,10 @@ export function buildLocalBusinessSchema() {
     paymentAccepted: "Cash, Check, Financing",
     address: {
       "@type": "PostalAddress",
-      streetAddress: STREET_ADDRESS,
       addressLocality: ADDRESS_LOCALITY,
       addressRegion: ADDRESS_REGION,
-      postalCode: POSTAL_CODE,
       addressCountry: ADDRESS_COUNTRY,
     },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 36.1507,
-      longitude: -115.3332,
-    },
-    hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${STREET_ADDRESS}, ${ADDRESS_LOCALITY}, ${ADDRESS_REGION} ${POSTAL_CODE}`)}`,
     openingHoursSpecification: OPENING_HOURS_SPEC.map((h) => ({
       "@type": "OpeningHoursSpecification",
       dayOfWeek: h.dayOfWeek,
@@ -73,10 +63,8 @@ export function buildLocalBusinessSchema() {
       name: BROKERAGE,
       address: {
         "@type": "PostalAddress",
-        streetAddress: STREET_ADDRESS,
         addressLocality: ADDRESS_LOCALITY,
         addressRegion: ADDRESS_REGION,
-        postalCode: POSTAL_CODE,
         addressCountry: ADDRESS_COUNTRY,
       },
     },
@@ -123,10 +111,8 @@ export function buildPersonSchema() {
     ],
     address: {
       "@type": "PostalAddress",
-      streetAddress: STREET_ADDRESS,
       addressLocality: ADDRESS_LOCALITY,
       addressRegion: ADDRESS_REGION,
-      postalCode: POSTAL_CODE,
       addressCountry: ADDRESS_COUNTRY,
     },
   };

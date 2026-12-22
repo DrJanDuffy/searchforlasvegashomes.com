@@ -26,15 +26,12 @@ export const PHONE_HREF = "tel:+17022221964";
 export const EMAIL = "drjan@searchforlasvegashomes.com";
 export const EMAIL_HREF = "mailto:drjan@searchforlasvegashomes.com";
 
-export const STREET_ADDRESS = "1980 Festival Plaza Drive, Suite 300";
 export const ADDRESS_LOCALITY = "Las Vegas";
 export const ADDRESS_REGION = "NV";
-export const POSTAL_CODE = "89135";
 export const ADDRESS_COUNTRY = "US";
-export const ADDRESS_LINE = `${STREET_ADDRESS}, ${ADDRESS_LOCALITY}, ${ADDRESS_REGION} ${POSTAL_CODE}`;
-export const ADDRESS_NEIGHBORHOOD = "Downtown Summerlin";
 
-export const MAPS_SEARCH_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS_LINE)}`;
+export const BOOK_CALL_URL =
+  "https://calendly.com/drjanduffy/15min?utm_source=searchforlasvegashomes-com&utm_medium=website&utm_campaign=book-a-call";
 export const GBP_REVIEWS_URL =
   "https://www.google.com/search?q=Dr.+Jan+Duffy+Berkshire+Hathaway+Las+Vegas+reviews";
 

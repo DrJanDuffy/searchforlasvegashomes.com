@@ -1,30 +1,29 @@
 import {
-  ADDRESS_LINE,
-  ADDRESS_NEIGHBORHOOD,
+  AGENT_LICENSE,
+  BOOK_CALL_URL,
+  BROKERAGE,
   BUSINESS_HOURS,
   EMAIL,
   EMAIL_HREF,
   GBP_REVIEWS_URL,
-  MAPS_SEARCH_URL,
   PHONE_DISPLAY,
   PHONE_HREF,
-  STREET_ADDRESS,
 } from '@/config/site';
 
 export default function ContactSection() {
   return (
     <section id="contact" className="section-pad bg-[var(--color-ink)] text-white">
       <div className="container-max">
-        <p className="eyebrow text-[var(--color-brass-light)]">Visit & call</p>
+        <p className="eyebrow text-[var(--color-brass-light)]">Call & book</p>
         <h2 className="display-title mt-3 max-w-2xl text-4xl md:text-5xl">
           Ready to search Las Vegas homes with a guide?
         </h2>
         <p className="mt-4 max-w-xl text-white/70">
-          Dr. Jan Duffy · Berkshire Hathaway HomeServices Nevada Properties · Downtown
-          Summerlin office.
+          Dr. Jan Duffy · Berkshire Hathaway HomeServices Nevada Properties · License
+          S.0197614.LLC
         </p>
 
-        <div className="mt-12 grid gap-10 lg:grid-cols-2">
+        <div className="mt-12 grid gap-10">
           <div className="space-y-6">
             <div>
               <p className="text-sm uppercase tracking-[0.18em] text-white/50">Phone</p>
@@ -45,13 +44,11 @@ export default function ContactSection() {
               </a>
             </div>
             <div>
-              <p className="text-sm uppercase tracking-[0.18em] text-white/50">Office</p>
+              <p className="text-sm uppercase tracking-[0.18em] text-white/50">Brokerage</p>
               <p className="mt-2 text-lg text-white">
-                {STREET_ADDRESS}
+                {BROKERAGE}
                 <br />
-                Las Vegas, NV 89135
-                <br />
-                <span className="text-white/60">({ADDRESS_NEIGHBORHOOD})</span>
+                License {AGENT_LICENSE}
               </p>
             </div>
             <div>
@@ -69,28 +66,18 @@ export default function ContactSection() {
               <a href={PHONE_HREF} className="btn-primary">
                 Call {PHONE_DISPLAY}
               </a>
-              <a href={MAPS_SEARCH_URL} className="btn-ghost" target="_blank" rel="noopener noreferrer">
-                Directions
+              <a href={BOOK_CALL_URL} className="btn-ghost" target="_blank" rel="noopener noreferrer">
+                Book a call
               </a>
               <a href={GBP_REVIEWS_URL} className="btn-ghost" target="_blank" rel="noopener noreferrer">
                 View Google Reviews
               </a>
             </div>
           </div>
-
-          <div className="overflow-hidden rounded-sm border border-white/10 bg-[var(--color-ink-soft)]">
-            <iframe
-              title={`Map to ${ADDRESS_LINE}`}
-              src={`https://www.google.com/maps?q=${encodeURIComponent(ADDRESS_LINE)}&output=embed`}
-              className="h-[320px] w-full border-0 md:h-full md:min-h-[420px]"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-          </div>
         </div>
 
         <p className="mt-10 text-sm text-white/50">
-          {ADDRESS_LINE} · Equal Housing Opportunity · License S.0197614.LLC
+          {BROKERAGE} · Equal Housing Opportunity · License S.0197614.LLC
         </p>
       </div>
     </section>

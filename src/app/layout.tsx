@@ -7,7 +7,6 @@ import Navigation from "@/components/Navigation";
 import StructuredData from "@/components/StructuredData";
 import WebVitalsMonitor from "@/components/WebVitalsMonitor";
 import {
-  ADDRESS_LINE,
   AGENT_LICENSE_LINE,
   AGENT_NAME,
   PHONE_DISPLAY,
@@ -120,7 +119,6 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="//www.realscout.com" />
         <meta name="geo.region" content="US-NV" />
         <meta name="geo.placename" content="Las Vegas" />
-        <meta name="business-address" content={ADDRESS_LINE} />
         <meta name="business-phone" content={PHONE_DISPLAY} />
       </head>
       <body className="antialiased">
@@ -134,7 +132,6 @@ export default function RootLayout({
             REALTOR®
           </p>
           <p className="mt-1">{AGENT_LICENSE_LINE}</p>
-          <p className="mt-1">{ADDRESS_LINE}</p>
           <p className="mt-1">
             Call{" "}
             <a href={`tel:+17022221964`} className="underline">

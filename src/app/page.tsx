@@ -47,8 +47,8 @@ const homeFaqs = [
     a: `Call ${PHONE_DISPLAY} or use the contact section. Share addresses you want to see and preferred times; tours are arranged around listing access windows.`,
   },
   {
-    q: 'Where is the office located?',
-    a: 'Berkshire Hathaway HomeServices Nevada Properties at 1980 Festival Plaza Drive, Suite 300, Las Vegas, NV 89135 (Downtown Summerlin). Hours are Monday–Friday 9:00 AM–6:00 PM, weekends by appointment.',
+    q: 'Which brokerage is Dr. Jan with?',
+    a: 'Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Hours are Monday–Friday 9:00 AM–6:00 PM, weekends by appointment.',
   },
 ];
 

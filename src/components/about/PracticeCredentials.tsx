@@ -1,5 +1,4 @@
 import {
-  ADDRESS_LINE,
   AGENT_LICENSE,
   BROKERAGE,
   PHONE_DISPLAY,
@@ -23,8 +22,7 @@ export default function PracticeCredentials() {
           Licensed, local, and accountable
         </h2>
         <p className="mt-4 max-w-2xl text-[var(--color-text-muted)]">
-          You get a named agent, a Downtown Summerlin office, and a direct line—not a
-          call center.
+          You get a named agent and a direct line—not a call center.
         </p>
 
         <dl className="mt-12 grid gap-6 sm:grid-cols-2">
@@ -50,7 +48,9 @@ export default function PracticeCredentials() {
           <p className="mt-3 max-w-3xl text-[var(--color-text-muted)]">
             {SERVICE_AREAS.join(' · ')} · and surrounding Clark County communities.
           </p>
-          <p className="mt-4 text-[var(--color-text-muted)]">{ADDRESS_LINE}</p>
+          <p className="mt-4 text-[var(--color-text-muted)]">
+            {BROKERAGE} · License {AGENT_LICENSE}
+          </p>
           <a href={PHONE_HREF} className="btn-primary mt-6 inline-flex">
             Call {PHONE_DISPLAY}
           </a>
